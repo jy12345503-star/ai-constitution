@@ -3,6 +3,8 @@
 《인간과 인공지능의 공존을 위한 헌법》 **AI 헌법 제1판 — 공개 초안**을 인터넷에 공개하기 위한 정적 웹사이트 패키지입니다.
 `index.html` 하나로 완전하게 동작하며, 외부 CDN이나 빌드 도구 없이 GitHub Pages에 그대로 올려 쓸 수 있습니다.
 
+🌐 **공개 사이트:** <https://jy12345503-star.github.io/ai-constitution/>
+
 [English version ↓](#english)
 
 ---
@@ -40,18 +42,17 @@
 - **참조 국제 규범**: EU 인공지능법(Regulation (EU) 2024/1689), 유네스코 AI 윤리 권고(2021), OECD AI 원칙(2019·2024 개정), 유럽평의회 AI 기본협약(CETS 225, 2024)
 - 지표 표와 조항별 대조표는 본문 **부록 1·2**, 출처는 **부록 3**에 있습니다.
 
-## 4. ★ 먼저 할 일: 사이트 주소 바꾸기
+## 4. 공개 주소
 
-최종 공개 주소가 아직 정해지지 않아, 이 패키지의 주소는 모두 자리표시자 **`https://YOUR-SITE-URL/`** 로 적혀 있습니다.
-사이트 주소(예: `https://<GitHub 사용자명>.github.io/ai-constitution/`)가 정해지면 **아래 3개 파일**의 `YOUR-SITE-URL`을 실제 주소로 바꿔 주세요. (끝의 `/` 포함)
+이 사이트의 공개 주소는 **https://jy12345503-star.github.io/ai-constitution/** 입니다.
 
-| 파일 | 바꿀 곳 |
+| 파일 | 반영된 주소 |
 |---|---|
-| `index.html` | `<link rel="canonical" href="https://YOUR-SITE-URL/">` 와 JSON-LD의 `"url": "https://YOUR-SITE-URL/"` (2곳) |
-| `robots.txt` | `Sitemap: https://YOUR-SITE-URL/sitemap.xml` |
-| `sitemap.xml` | 모든 `<loc>https://YOUR-SITE-URL/...</loc>` 값 (6곳) |
+| `index.html` | `<link rel="canonical" href="https://jy12345503-star.github.io/ai-constitution/">` 와 JSON-LD의 `"url": "https://jy12345503-star.github.io/ai-constitution/"` |
+| `robots.txt` | `Sitemap: https://jy12345503-star.github.io/ai-constitution/sitemap.xml` |
+| `sitemap.xml` | 모든 `<loc>https://jy12345503-star.github.io/ai-constitution/...</loc>` 값 (6곳) |
 
-> 다른 호스팅(Cloudflare Pages, Netlify 등)을 쓰게 되어도 같은 방법으로 세 파일만 바꾸면 됩니다.
+> 다른 호스팅(Cloudflare Pages, Netlify 등)으로 옮기게 되면 위 세 파일의 주소만 새 주소로 바꾸면 됩니다.
 
 ## 5. 브라우저에서 열리게 하기 — GitHub Pages 공개
 
@@ -63,13 +64,13 @@
    ```
 3. 저장소의 **Settings → Pages** 로 이동
 4. **Build and deployment → Source** 에서 `Deploy from a branch` 선택 → **Branch**: `main`, 폴더: `/ (root)` → **Save**
-5. 1~3분 뒤 `https://<사용자명>.github.io/<저장소이름>/` 을 브라우저에서 열어 확인
+5. 1~3분 뒤 `https://jy12345503-star.github.io/ai-constitution/` 을 브라우저에서 열어 확인 (이미 설정 완료되어 위 주소로 열립니다)
 
 > GitHub Pages 무료 공개는 저장소가 **Public**이어야 합니다. `.nojekyll` 파일이 있어서 파일이 그대로 제공됩니다.
 
 ## 6. 구글 검색에 노출되게 하기 — Google Search Console
 
-1. [Google Search Console](https://search.google.com/search-console) 접속 → **속성 추가** → **URL 접두어** → 사이트 주소 입력 (예: `https://<사용자명>.github.io/ai-constitution/`)
+1. [Google Search Console](https://search.google.com/search-console) 접속 → **속성 추가** → **URL 접두어** → 사이트 주소 `https://jy12345503-star.github.io/ai-constitution/` 입력
 2. 소유권 확인에서 **HTML 태그** 방식 선택 → `<meta name="google-site-verification" content="...">` 코드가 나옴
 3. 그 코드를 `index.html`의 `<head>` 안에 있는 주석에서 찾아 바꿔 넣고, 주석 기호(`<!--` 와 `-->`)를 지운 뒤 저장(커밋):
    ```html
@@ -77,12 +78,12 @@
    <meta name="google-site-verification" content="GOOGLE_SITE_VERIFICATION_CODE" /> -->
    ```
 4. Search Console에서 **확인** 클릭
-5. 왼쪽 메뉴 **Sitemaps** → `sitemap.xml` 입력 → **제출** (예: `https://<사용자명>.github.io/ai-constitution/sitemap.xml`)
+5. 왼쪽 메뉴 **Sitemaps** → `https://jy12345503-star.github.io/ai-constitution/sitemap.xml` 입력 → **제출**
 6. 위쪽 검색창(**URL 검사**)에 사이트 주소 입력 → **색인 생성 요청**
 
 ## 7. 네이버 검색에 노출되게 하기 — 네이버 서치어드바이저
 
-1. [네이버 서치어드바이저](https://searchadvisor.naver.com) 접속 → **웹마스터 도구** → **사이트 등록** → 사이트 주소 입력
+1. [네이버 서치어드바이저](https://searchadvisor.naver.com) 접속 → **웹마스터 도구** → **사이트 등록** → 사이트 주소 `https://jy12345503-star.github.io/ai-constitution/` 입력
 2. 소유권 확인에서 **HTML 태그** 방식의 `<meta name="naver-site-verification" content="...">` 코드 확인
 3. `index.html`의 `<head>` 안 주석을 찾아 `content` 값을 바꿔 넣고 주석 기호를 지운 뒤 저장(커밋):
    ```html
@@ -97,7 +98,7 @@
 
 - 등록하자마자 바로 검색에 나오지는 않습니다. **Google 색인까지 보통 며칠~몇 주**, **네이버도 며칠** 걸릴 수 있습니다.
 - 확인 방법: Google·네이버에서 `site:사이트주소` 검색, 또는 Search Console의 **색인 생성 → 페이지**, 서치어드바이저의 수집·색인 현황 메뉴
-- 색인이 안 될 때 흔한 원인: ① `YOUR-SITE-URL` 교체 누락 ② 저장소가 Private ③ Pages 설정을 아직 안 함 ④ 제출 직후라 아직 대기 중
+- 색인이 안 될 때 흔한 원인: ① canonical·sitemap 주소 불일치 ② 저장소가 Private ③ Pages 설정을 아직 안 함 ④ 제출 직후라 아직 대기 중
 - `robots.txt`는 모든 검색엔진을 허용(`User-agent: *` / `Allow: /`)하고 있습니다. 웹사이트의 `<head>`에도 `robots`·`description`·`og:*` 메타 태그와 구조화 데이터(JSON-LD)를 넣어 두었습니다.
 
 ## 9. 개방형 공개 초안 안내
@@ -123,6 +124,8 @@
 
 A static website package to publish **The Constitution for the Coexistence of Humans and Artificial Intelligence — AI Constitution, First Edition (Public Draft)**. Everything works from a single `index.html`, with no CDN or build step.
 
+🌐 **Live site:** <https://jy12345503-star.github.io/ai-constitution/>
+
 ## What is in this folder
 
 | File | Description |
@@ -146,15 +149,17 @@ The Constitution draws on the constitutions of 12 countries that rank high on ob
 - **The 12 countries**: Denmark, Norway, Finland, Sweden, Iceland, Switzerland, Germany, the Netherlands, Ireland, Singapore, Estonia, Republic of Korea.
 - **International norms referenced**: EU AI Act (Regulation (EU) 2024/1689), UNESCO Recommendation on the Ethics of AI (2021), OECD AI Principles (2019, amended 2024), Council of Europe Framework Convention on AI (CETS 225, 2024).
 
-## ★ First: replace the site address
+## Public address
 
-The final public address is not fixed yet, so every address in this package is the placeholder **`https://YOUR-SITE-URL/`**. Once your site address is known (for example `https://<username>.github.io/ai-constitution/`), replace `YOUR-SITE-URL` in these three files:
+The public address of this site is **https://jy12345503-star.github.io/ai-constitution/**.
 
-| File | Where |
+| File | Address used |
 |---|---|
-| `index.html` | `<link rel="canonical" href="https://YOUR-SITE-URL/">` and the JSON-LD `"url": "https://YOUR-SITE-URL/"` (2 places) |
-| `robots.txt` | `Sitemap: https://YOUR-SITE-URL/sitemap.xml` |
-| `sitemap.xml` | every `<loc>https://YOUR-SITE-URL/...</loc>` value (6 places) |
+| `index.html` | `<link rel="canonical" href="https://jy12345503-star.github.io/ai-constitution/">` and the JSON-LD `"url": "https://jy12345503-star.github.io/ai-constitution/"` |
+| `robots.txt` | `Sitemap: https://jy12345503-star.github.io/ai-constitution/sitemap.xml` |
+| `sitemap.xml` | every `<loc>https://jy12345503-star.github.io/ai-constitution/...</loc>` value (6 places) |
+
+> If you move the site to another host (Cloudflare Pages, Netlify, etc.), update the address in those three files.
 
 ## Publish with GitHub Pages
 
@@ -162,20 +167,20 @@ The final public address is not fixed yet, so every address in this package is t
 2. **Add file → Upload files** and upload every file in this folder → **Commit changes** (or push with git).
 3. **Settings → Pages**.
 4. **Build and deployment → Source**: `Deploy from a branch` → **Branch**: `main`, folder `/ (root)` → **Save**.
-5. After 1–3 minutes, open `https://<username>.github.io/<repository>/` in a browser.
+5. After 1–3 minutes, open `https://jy12345503-star.github.io/ai-constitution/` in a browser (already configured and live).
 
 ## Google Search Console
 
-1. Open [Google Search Console](https://search.google.com/search-console) → **Add property** → **URL prefix** → enter your site address.
+1. Open [Google Search Console](https://search.google.com/search-console) → **Add property** → **URL prefix** → enter `https://jy12345503-star.github.io/ai-constitution/`.
 2. Choose the **HTML tag** verification method and copy the `<meta name="google-site-verification" content="...">` tag.
 3. In the `<head>` of `index.html`, uncomment the placeholder comment and paste your value in place of `GOOGLE_SITE_VERIFICATION_CODE`, then commit.
 4. Click **Verify**.
-5. **Sitemaps** → submit `sitemap.xml` (e.g. `https://<username>.github.io/ai-constitution/sitemap.xml`).
+5. **Sitemaps** → submit `https://jy12345503-star.github.io/ai-constitution/sitemap.xml`.
 6. Use **URL Inspection** → **Request indexing**.
 
 ## Naver Search Advisor
 
-1. Open [Naver Search Advisor](https://searchadvisor.naver.com) → **Webmaster tools** → **Add site** → enter your site address.
+1. Open [Naver Search Advisor](https://searchadvisor.naver.com) → **Webmaster tools** → **Add site** → enter `https://jy12345503-star.github.io/ai-constitution/`.
 2. Choose the **HTML tag** method and copy the `<meta name="naver-site-verification" content="...">` tag.
 3. In `index.html`, replace `NAVER_SITE_VERIFICATION_CODE` in the commented placeholder with your value, uncomment it, and commit.
 4. Click **Verify** → **Request → Submit sitemap** with `sitemap.xml` → **Request → Collect web pages** for `/`.
@@ -184,7 +189,7 @@ The final public address is not fixed yet, so every address in this package is t
 
 - Nothing appears in search immediately. **Google indexing usually takes days to weeks**; **Naver usually takes days**.
 - Check with `site:<your address>` or the indexing status pages in Search Console / Search Advisor.
-- Common reasons for not being indexed: `YOUR-SITE-URL` not yet replaced, repository still Private, Pages not enabled, or the submission is simply still pending.
+- Common reasons for not being indexed: canonical/sitemap address mismatch, repository still Private, Pages not enabled, or the submission is simply still pending.
 
 ## Open public draft notice
 
